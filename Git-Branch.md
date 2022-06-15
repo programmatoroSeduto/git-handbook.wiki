@@ -44,6 +44,16 @@ git checkout -b <your-brand-new-branch>
 git checkout -b <your-brand-new-branch> <existing-branch>
 ```
 
+## Delete a branch
+
+```bash
+# normal
+git checkout -d <your-branch>
+
+# forcing
+git checkout -D <your-branch>
+```
+
 # Useful links
 
 - a decent introduction to [git branches](https://git-scm.com/book/it/v2/Git-Branching-Branches-in-a-Nutshell)
