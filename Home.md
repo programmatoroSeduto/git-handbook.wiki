@@ -18,7 +18,7 @@ Here are some of the PROs of the GitHub Wikis:
 And some CONs:
 
 - only for public repositories
-- not easy to nest pages and to make comples indexes (maybe could be better using Shinx or similar?)
+- not easy to nest pages and to make comples indexes (maybe could be better using Sphinx or similar?)
 
 ---
 
