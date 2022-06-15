@@ -20,6 +20,17 @@ And some CONs:
 - only for public repositories
 - not easy to nest pages and to make comples indexes (maybe could be better using Sphinx or similar?)
 
+# Useful Links
+
+- Maybe the best giude to learn Git [here](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
+    - [Git basics](https://www.atlassian.com/git/tutorials/what-is-version-control)
+    - [Git getting started](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
+    - [Collaborating on Git](https://www.atlassian.com/git/tutorials/syncing)
+        - [Making a Pull Request](https://www.atlassian.com/git/tutorials/making-a-pull-request)
+        - [Branches](https://www.atlassian.com/git/tutorials/using-branches)
+    - [Git tricks](https://www.atlassian.com/git/tutorials/advanced-overview)
+
+- 
 ---
 
 ![Adding images is easy!](https://github.githubassets.com/images/modules/logos_page/Octocat.png)
