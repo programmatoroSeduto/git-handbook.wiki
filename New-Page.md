@@ -1,3 +1,0 @@
-# A new page is born
-
-And it is located inside a folder. wooooooOOOOooooooow....
