@@ -96,3 +96,7 @@ The commit is a local operation. After that, we have to send the new state of th
 # 5 -- push
 git push <your-repo-URL> <your-working-branch>
 ```
+
+# Useful Links
+
+- [about --amend](https://www.atlassian.com/it/git/tutorials/rewriting-history)
