@@ -6,13 +6,51 @@ Here are some common operations for setting a .git repository after clone or ini
 
 **best practise**: avoid yourself using `--global` ! Take your settings in a separated folder, and, at most, create a script to automatically configure your .git .
 
+# Notes about Git Config
+
+git config is the main tool to configure the repository. 
+
+- the command `git config` modifies a `.gitconfig` file inside the repository; it alters the global one with the option `--global`
+- **GET** : just write 3 words, for instance `git config user.name`
+- **SET** : add also a string value at the end of the command, `git config user.name "my name"`
+- `--local` to interact with the local `.gitconfig` (local level), `--global` to interact with the global `.gitconfig` (user level), `--system` is the uppermost level (machine level)
+
+## very common configuration options for git config
+
+- user.email "email"
+- user.name "name"
+- text editor: core.editor "editor"
+- terminal colored output: color.ui {true, false}
+
 ## Choose your text editor
 
 ```bash
 git config core.editor "your-command"
 ```
 
-## remote repositories
+Options for some common text editors:
+
+- ATOM `git config --global core.editor "atom --wait"`
+- EMACS `git config --global core.editor "emacs"`
+- NANO `git config --global core.editor "nano -w"`
+- VIM (default) `git config --global core.editor "vim"`
+- TEXTMATE `git config --global core.editor "mate -w"`
+
+## Aliases
+
+An alias is a shorter command, or a command running a sequenc eof real commands. In other words, you can create an alias (a shrt command) to run a task, a sequence of commands, saving time during the work. 
+
+```bash
+# ES: create alias 'ci' -> 'commit'
+#    notice how the commands are written
+git config alias.ci commit
+
+# ES: commit with amend (alias in alias)
+#    'amend' -> 'ci' --amend -> commit --amend
+git config alias.amend ci --amend
+```
+
+# remote repositories with git remote
 
 Why writing long URLs? Just use a name! 
 
