@@ -78,6 +78,16 @@ git config code.editor "my-preferred-editor"
 # git config code.editor "code"
 ```
 
+### Commit with --amend
+
+It could happen to make a commit, and immediately after to realize of having written a bad commit comment, or to have committed a incomplete file. Instead of redoing the commit deleting the previous one, you can "correct" the current commit with
+
+```bash
+git commit --amend --m "this is a new comment"
+```
+
+VERY IMPORTANT TO NOTICE! the current commit will be deleted, and replaced with the commit of the actually tracked files. If you only want to rename the commit, move the commit first. 
+
 ### 5 -- update the remote repo
 
 The commit is a local operation. After that, we have to send the new state of the repo to GitHub or other system, with this command:
