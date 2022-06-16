@@ -36,7 +36,7 @@ Options for some common text editors:
 - VIM (default) `git config --global core.editor "vim"`
 - TEXTMATE `git config --global core.editor "mate -w"`
 
-## Aliases
+## Using aliases
 
 An alias is a shorter command, or a command running a sequenc eof real commands. In other words, you can create an alias (a shrt command) to run a task, a sequence of commands, saving time during the work. 
 
