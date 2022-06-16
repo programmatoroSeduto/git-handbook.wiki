@@ -30,7 +30,7 @@ And some CONs:
         - [Branches](https://www.atlassian.com/git/tutorials/using-branches)
     - [Git tricks](https://www.atlassian.com/git/tutorials/advanced-overview)
 
-- 
+- a essential [Git cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
 ---
 
 ![Adding images is easy!](https://github.githubassets.com/images/modules/logos_page/Octocat.png)
