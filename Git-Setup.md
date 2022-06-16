@@ -32,3 +32,4 @@ git remote rm <URL-name>
 # Useful links
 
 - official docs about [`git config`](https://git-scm.com/docs/git-config)
+- a more friendly page about [`git config`](https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-config)
