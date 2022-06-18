@@ -86,9 +86,13 @@ git remote get-url <URL-name>
 git remote rm <URL-name>
 ```
 
-# .gitignore file
+# .gitignore files
 
-Put this file inside the root folder of the repository. For a deeper explaination of how .gitignore works, see the official documentation. Just a little of syntax:
+Put this file inside the root folder of the repository. For a deeper explaination of how .gitignore works, see the official documentation. 
+
+## .gitignore syntax
+
+Just a little of syntax:
 
 - **comments**
     
