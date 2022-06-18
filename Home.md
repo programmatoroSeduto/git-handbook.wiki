@@ -52,7 +52,7 @@ Here are some mechanisms offered by Git for "saving" a set of files:
 
 ## the "rooms" of Git
 
-let's start from a cloned repository with no changes compared to the original one. 
+let's start from a cloned repository with no changes compared to the original one. Understanding where you are allows you to understand how to undo changes or to move across the history of the project. 
 
 ### idle area
 
