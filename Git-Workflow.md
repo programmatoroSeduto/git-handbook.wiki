@@ -101,6 +101,84 @@ The commit is a local operation. After that, we have to send the new state of th
 git push <your-repo-URL> <your-working-branch>
 ```
 
+# GIT STASH
+
+Stash allows to set apart ("shelves" or also "stashes") a small change, in order to restart developing it later on. It is useful when you don't want to create a new branch neither to commit changes. 
+
+This command takes the updates in the stage area, and marks them into a local cache. In particular, it works in this way:
+
+1. save the uncommitted changes (both staged or unstaged, but not untracked, hence completely brand new files or .gitignore ignored files)
+2. assign a ID to the stash (the mechanism is quite similar to a commit)
+3. revert the status of the repo to the HEAD commit
+
+the stash cache is a *stack*: undoing staches means to reapply the changes from the most recent one to the oldest one. 
+
+## Stash a change -- create a stash
+
+**push** on the top of the stash stack. 
+
+```bash
+git stash
+
+# add a comment message to the stash
+git stash save <...opt...> "your comment"
+
+# add also the untracked files (but not the ignored ones)
+git stash -u
+
+# add literally everyting
+git stash --all
+```
+
+## list of the stashes
+
+This command prints te lis of the stashes until now:
+
+```bash
+git stash list
+```
+
+## un-stash a change -- apply a stash
+
+**pop** from the top of the stash stack. This deletes the popped stash, unless specific options are not given to the program. More precisely, the `stash@{0}` will be re-applied. 
+
+```bash
+git stash pop
+
+# in case you don't want to remove the stash,
+git stash apply
+
+# select a specific stash to re-apply (for example, 2)
+git stash pop stash@{2}
+
+# apply a stash on a brand new brahc
+#    it could help in avoiding conflicts
+git stash branch <branch_name> stash@{<num_stash>}
+```
+
+## Inspect the stashes
+
+the following command is a diff for the stashes:
+
+```bash
+# compare the stash@{0} with the current working directory
+git stash show
+
+# more details pls!
+git stash show -p
+```
+
+## delete a stash
+
+```bash
+# delete every stash
+git stash clear
+
+# delete a specific stash only
+git stash drop stash@{1}
+```
+
 # Useful Links
 
 - [about --amend](https://www.atlassian.com/it/git/tutorials/rewriting-history)
+- [about `git stash`](https://www.atlassian.com/git/tutorials/saving-changes/git-stash)
