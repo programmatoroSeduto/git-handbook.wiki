@@ -29,6 +29,17 @@ And some CONs:
 - check the status of the workflow. status
 - take a snapshot of the project: commit, commit --amend
 
+# Git -- main features
+
+- simple workflow management: track code changes, checkpoints
+- "branched" workflow: make a branch and merge a branch
+- communication with a remote repo to collaborate with other developers at the same project
+- host a repository
+- work history and modification logs, version labeling and "multiple folder" invisible storage
+- **restore a previous state of the program**
+- project deployment as archive or others
+
+
 # Useful Links
 
 - Maybe the best giude to learn Git [here](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
