@@ -88,6 +88,10 @@ git commit --amend --m "this is a new comment"
 
 VERY IMPORTANT TO NOTICE! the current commit will be deleted, and replaced with the commit of the actually tracked files. If you only want to rename the commit, move the commit first. 
 
+### Add and Commit
+
+the command `git commit -a` is equivalent to the sequence `git add *` then `git commit`. 
+
 ## 5 -- update the remote repo
 
 The commit is a local operation. After that, we have to send the new state of the repo to GitHub or other system, with this command:
