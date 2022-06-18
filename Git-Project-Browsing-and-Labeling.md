@@ -167,7 +167,44 @@ git tag -d <checksum>
 
 # GIT CHECKOUT -- explore commits and branches
 
-...TODO...
+this commands operates on files, commits and branches. In particular it can be used to see and test old commits: every time you use `git checkout` the command reverts the entire working directory to a given project status. *It can be used also to undo changes*. (if you're not interested in losting your updates, remember to stash them, or to commit them, before calling checkout)
+
+Most of the times, `git checkout` can recognize the type of entity we're referring to. 
+
+## Aside -- detached head
+
+moving between branched simply moves HEAD. moving along commits instead creates a so called *detached HEAD state*. A sorto of "spectator mode": git allows you to explore the commits with a HEAD different from the real HEAD which remains on the tip of the branch. To restore this, simply to `git checkout HEAD`. 
+
+## branch checkout
+
+The command moves HEAD to the tip of the pointed branch. 
+
+```bash
+# go to the last commit of one given branch
+git checkout <branch_name>
+```
+
+## commit checkout
+
+this type of checkout causes git to pass into the *detached HEAD state*. 
+
+```bash
+# go to a commit (check, label, version, ...)
+git checkout <commit_reference>
+
+# to return to the correct HEAD, change branch or do this
+git checkout HEAD
+```
+
+### checkout to a remote branch
+
+```bash
+# first, download the entire list of branches
+git fetch --all
+
+# then switch as usual
+git checkout <branch_name>
+```
 
 # Useful links
 
