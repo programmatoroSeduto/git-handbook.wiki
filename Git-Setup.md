@@ -1,3 +1,14 @@
+# In this page
+
+- git config:
+    - choose your preferred editor
+    - .gitconfig file, options --local, --global and --machine, option --edit
+    - user options
+
+- command aliases
+- remotes
+- .gitignore file
+
 # Configuring Git
 
 Here are some common operations for setting a .git repository after clone or init. 
@@ -76,7 +87,62 @@ git remote get-url <URL-name>
 git remote rm <URL-name>
 ```
 
+# .gitignore file
+
+Put this file inside the root folder of the repository. For a deeper explaination of how .gitignore works, see the official documentation. Just a little of syntax:
+
+- **comments**
+    
+    ```bash
+    # this is a comment
+    ```
+    
+- **all files with that extension**
+    
+    ```bash
+    *.log
+    ```
+    
+- **all the files inside a given folder** from the root folder of the repository
+    
+    ```bash
+    logs/*
+    ```
+    
+- **negation** allows you to add exceptions to a rule. Here's an example:
+    
+    ```bash
+    # exclude everything in the log folder ...
+    logs/*
+    
+    # ...EXCEPT this file
+    !logs/my_preferred_log.log
+    ```
+    
+- just notice that you can combine these notations: the symbol `*` it's similar to the one in the Linux bash. 
+    
+    ```bash
+    */log_*.log
+    ```
+    
+## Notice -- how to manage file tracking with .gitignore
+
+- Git will *not* ignore the file if you've already committed it. You have to untrack it first, then it will be ignored. `git rm --cached <file_to_ignore>`
+
+## Check if .gitignore is working
+
+```bash
+git check-ignore -v
+```
+
+## commit a .gitignore file
+
+by default Git will not automatically track the .gitignore file. However sometimes you want to save this file alongside with the repository; in this case, you have to track it manually using `git add .gitignore`. 
+
 # Useful links
 
 - official docs about [`git config`](https://git-scm.com/docs/git-config)
 - a more friendly page about [`git config`](https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-config)
+- a tool for authomatically generating a .gitignore file depending on your project, [here](https://www.toptal.com/developers/gitignore)
+- official (awful) notes about the [`.gitignore` file](https://git-scm.com/docs/gitignore)
+- a very good guide to [`.gitignore` files](https://www.pluralsight.com/guides/how-to-use-gitignore-file)
