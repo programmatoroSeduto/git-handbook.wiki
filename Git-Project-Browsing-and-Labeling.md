@@ -10,6 +10,19 @@ i.e. how to
 
 And what you need for freely exloring a Git repository. 
 
+## What is a commit
+
+A commit is a file with a SHA-1 checksum for name. It is stored into the folder `.git` inside the repository. 
+
+## How to point to a commit
+
+- using the chechsum, see git log
+- using the first 6 characters of a checksum
+- using the branch name
+- using the HEAD pointer (it indicates the current branch)
+- using the labels
+- relatively to one other commit, e.g. `HEAD~3` means *3 commits before HEAD*
+
 # GIT STATUS -- current repo status
 
 This command provides informations about the current status of the repository. In particular,
@@ -60,7 +73,10 @@ git diff
 
 # GIT LOG -- project history
 
-this command prints the list of the commits. 
+this command prints the list of the commits. It is very useful because:
+
+- it tells about the history of the project, the checkpoints
+- it allows to retrieve the checksums of the commits, in order to restore a previous project status
 
 ## the best way to use it
 
@@ -69,6 +85,22 @@ git log --prety=oneline
 ```
 
 the output has many lines; the first field is che *checksum* of the commit, which is also the very first label of the commit, indeed you can use the complete checksum as one of the files in git diff. The second one is the comment related to the commit. 
+
+## Log about one specific file
+
+```bash
+print every commit containing updates upon a specific file
+git log <this_file>
+```
+
+## Useful Git log options
+
+- limit the number of lines: `-n <limit>`
+- each commit printed in one single line: `--oneline` or also `--pretty=oneline`
+- also print the differences between commits: `--stat`
+- print the physical path of the commit: `-p`
+- display the commits of one author: `--author=<author>`
+- build a ASCII graph of the commits: `--graph --decorate --oneline`
 
 # Useful links
 
