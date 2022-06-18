@@ -20,6 +20,15 @@ And some CONs:
 - only for public repositories
 - not easy to nest pages and to make comples indexes (maybe could be better using Sphinx or similar?)
 
+# Git Commands - for tasks
+
+- init a repo: init
+- download/update a repo: clone, pull
+- update a existing repo: pull
+- track files: rm, add
+- check the status of the workflow. status
+- take a snapshot of the project: commit, commit --amend
+
 # Useful Links
 
 - Maybe the best giude to learn Git [here](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
