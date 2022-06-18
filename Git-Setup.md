@@ -50,6 +50,14 @@ git config alias.ci commit
 git config alias.amend ci --amend
 ```
 
+## Open up the config file
+
+The command opens the file up with your preferred `core.editor`.
+
+```bash
+git config --global --edit
+```
+
 # remote repositories with git remote
 
 Why writing long URLs? Just use a name! 
