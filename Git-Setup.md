@@ -4,7 +4,6 @@
     - choose your preferred editor
     - .gitconfig file, options --local, --global and --machine, option --edit
     - user options
-
 - command aliases
 - remotes
 - .gitignore file
