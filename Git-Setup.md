@@ -49,6 +49,7 @@ git config alias.ci commit
 #    'amend' -> 'ci' --amend -> commit --amend
 git config alias.amend ci --amend
 ```
+to use an alias, simply write `git <your alias> <other commands>`. An alias is just a replacement of the strings following the bash command `git`, just macros!
 
 ## Open up the config file
 
