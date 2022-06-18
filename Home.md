@@ -31,12 +31,12 @@ And some CONs:
 
 # Git -- main features
 
-- simple workflow management: track code changes, checkpoints
+- simple workflow management: track code changes, checkpoints, "stash" (and many other ways to save the status of the project)
+- **restore a previous state of the program** (the main reason you want to save the status of the repo: because you can go back to one working version instead of remaking the entire program to understand what went wrong; do you remember restore points in Windows? committing is quite similar to a restore point, but in a little trickier sense...)
 - "branched" workflow: make a branch and merge a branch
 - communication with a remote repo to collaborate with other developers at the same project
 - host a repository
 - work history and modification logs, version labeling and "multiple folder" invisible storage
-- **restore a previous state of the program**
 - project deployment as archive or others
 
 
