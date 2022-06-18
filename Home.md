@@ -39,6 +39,44 @@ And some CONs:
 - work history and modification logs, version labeling and "multiple folder" invisible storage
 - project deployment as archive or others
 
+## A note about the meaning of "saving"
+
+when you "add" a file, or "commit" a project, or "push", or other things, we commonly say that we are *saving* the project. The term *saving* is a little more nuanced than the common meaning: git offers many ways to save the files, depending on the status of the work. This mechanisms, which at the beginning could be a little confused, is necessary to track the files and, eventually, to restore them in case of troubles. 
+
+Here are some mechanisms offered by Git for "saving" a set of files:
+
+- track is different to save a file: tracking a file prepares a commit
+- *commit* == save locally
+- *push* == save on remote
+- *stash* == save locally *in a cache* (use this saving mechanism to "set apart" a change you want to develop better later on)
+
+## the "rooms" of Git
+
+let's start from a cloned repository with no changes compared to the original one. 
+
+### idle area
+
+The very first space immediately after a init, a clone, or others. 
+
+### the edit area
+
+it includes the untracked updated files. Git is unable to track a history of the changes on these files, because simply we didn't track them.
+
+This is the case of new files, or even of the ignored ones (see gitignore and other mechanisms). 
+
+### the staging area
+
+a file is in the stage are when you updated a file, and tracked the update, but without commit. In a nutshell, a file is in a stage area when you're updating it, and git is tracking it. 
+
+The staging area tells Git what changes to add to the next commit. It contains the pending updates to be committed. 
+
+### the history area
+
+after commit, a new snapshot is added to the collection, which is the *history* area. Immediatel after a commit, the files in the stage area go back to the "idle" area. 
+
+### The remote area
+
+the remote area comtains the commits only and their branches. you can interact with it using pull or push.
 
 # Useful Links
 
