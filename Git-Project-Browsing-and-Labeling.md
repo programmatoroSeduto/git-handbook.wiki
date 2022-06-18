@@ -10,3 +10,9 @@ i.e. how to
 
 And what you need for freely exloring a Git repository. 
 
+# GIT STATUS
+
+This command provides informations about the current status of the repository. In particular,
+
+- the branch you're in
+- if there are files in the staging area
