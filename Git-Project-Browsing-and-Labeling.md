@@ -36,7 +36,7 @@ This command provides informations about the current status of the repository. I
 git status
 ```
 
-# GIT DIFF -- showing the changes
+# GIT DIFF -- showing the changes between commits
 
 This command allows to understand (via console) what changes between one project step and another one. Take into account this symbols:
 
@@ -71,7 +71,7 @@ very very VERY simple:
 git diff
 ```
 
-# GIT LOG -- project history
+# GIT LOG -- project history and commits checksums
 
 this command prints the list of the commits. It is very useful because:
 
@@ -101,6 +101,73 @@ git log <this_file>
 - print the physical path of the commit: `-p`
 - display the commits of one author: `--author=<author>`
 - build a ASCII graph of the commits: `--graph --decorate --oneline`
+
+# GIT TAG -- labeling commits
+
+this command is used for 
+
+- versioning: give a tag like 'v1.0' to a stable commit
+- simple bookmarking (a better way than referring to commits using checksums...)
+
+There are two types of tags:
+
+- lightweight (few metadata, essentially simple bookmarks)
+- and annotated (a lot of metadata, usually employed to do versioning and to release a stable version of the project)
+
+## tagging -- assign a tag
+
+this command creates a tag for the last commit. Hence, first commit the changes, *and then* launch the command. 
+
+```bash
+# create a lightweight tag
+git tag <your_label>
+
+# create a annotated tag (configure Git first!)
+#    this is like a real commit
+git tag -a <your_label>
+#    with comment
+git tag -a <your_label> -m "your message"
+```
+
+### tagging a old commit
+
+what does it happen if your HEAD commit is not the one you want to label? No problem: just find the checksum of the commit you want to label (*the complete checksum*), and tag it. The checksum should be written as last argument. 
+
+```bash
+# create a lightweight tag
+git tag <your_label> <checksum>
+
+# create a annotated tag (configure Git first!)
+#    this is like a real commit
+git tag -a <your_label> <checksum>
+```
+
+### re-tagging an existent tag
+
+Just use the `-f` option, which tells git to replace the existing tag. 
+It is required since a error will be returned if you try to tag a commit which have been already tagged. 
+
+## tag listing
+
+it is an alternative to `git log`. 
+
+```bash
+git tag
+```
+
+## Delete a tag
+
+```bash
+# subsumed: HEAD
+git tag -d 
+
+# otherwise
+git tag -d <checksum>
+```
+
+# GIT CHECKOUT -- explore commits and branches
+
+...TODO...
 
 # Useful links
 
