@@ -16,7 +16,7 @@ Here are some common operations for setting a .git repository after clone or ini
 
 **best practise**: avoid yourself using `--global` ! Take your settings in a separated folder, and, at most, create a script to automatically configure your .git .
 
-# Notes about Git Config
+# GIT CONFIG -- set up your Git environment
 
 git config is the main tool to configure the repository. 
 
