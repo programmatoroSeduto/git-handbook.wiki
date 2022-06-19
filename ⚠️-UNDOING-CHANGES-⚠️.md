@@ -8,9 +8,59 @@ In order to be able to restore the project, you should first have clear in mind 
 - stage area 
 - history area (committed a staged update)
 
+# undo unstaged changes
+
+(clean) Note that this operation is not undo-able. 
+
+## undo with GIT CLEAN
+
+the main purpose of git clean is to delete untracked files from the repository. Its effect is not undo-able. Files specified in .gitignore will be ignored also by this command. 
+
+```bash
+# the common way to use this
+git clean -f
+# remove a specific file
+git clean -f <file_to_remove>
+
+# remove any untracked dirs
+git clean -d
+
+# "dry run": run this twice to delete something
+#    the first call shows how many files are going to be deleted
+#    the second one applies the clean
+git clean -n
+
+# also include the .gitignore files
+git clean ... -x
+
+# interactive mode
+git clean ... -i
+```
+
+Notice that it is possible to combine the options, for example using `git clean -d -x -n` or also, very useful, `git clean -xdi`. 
+
+### Options of Git clean
+
+Main options:
+
+- `-f` : force cleaning (see `git config clean.requireForce`: it requires to run `git clean` with one option amonf `-f`, `-n` or `-i`)
+- `-n` : two-calls mode. First call: list of files to delete. Second call: apply deletion.
+- `-i` : interactive mode (pretty much self-explainatory)
+
+Other options:
+
+- `-x` : include .gitignore files
+- `-d` : include also folders (recursive search)
+
+# Undo staged changes
+
+(reset --mixed, clean, reset --hard)
+
 # Undo a commit
 
-## ◀️ undo with git revert
+(reset --hard, revert, commit --amend, checkout)
+
+## ◀️ undo with GIT REVERT
 
 For undoing a commit on the same developing timeline (i.e. the same branch, each branch represents a timeline of the project) you can use `git revert HEAD` which is the same thing as to "undo" the changes and then publishing another commit where the update never happened. The advantage is that *git recalls what was modified*. 
 
@@ -24,7 +74,7 @@ git revert <commit_reference>
 
 Notice that the wrong commit is still in the history. 
 
-## ⚔️ undo with git reset --hard
+## ⚔️ undo with GIT RESET --HARD
 
 in public repositories and branches, it is better to use `git revert` because it keeps track of the wrong commits as well. In some cases it is useful to directly delete a commit or a series of commits. 
 
