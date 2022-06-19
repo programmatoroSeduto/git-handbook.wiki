@@ -69,7 +69,7 @@ The command opens the file up with your preferred `core.editor`.
 git config --global --edit
 ```
 
-# remote repositories with git remote
+# GIT REMOTE -- an address book
 
 Why writing long URLs? Just use a name! 
 
